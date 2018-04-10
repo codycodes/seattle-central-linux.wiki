@@ -1,6 +1,6 @@
 ## NRPE Testing
 
-This wiki page shows you how to test connectivity between a Nagios server and an NRPE client. These instructions are written from the perspective of having a network connection between both server and client. You'll need to update a file to allow the server to run the plugin and get the NRPE version information from the client. To view code which automates this process, please check it out here: 
+This wiki page shows you how to test connectivity between a Nagios server and an NRPE client. These instructions are written from the perspective of having a network connection between both server and client. You'll need to update a file to allow the server to run the plugin and get the NRPE version information from the client. To view code which automates this process, please check it out here: [Lab 1 - Configure your first Nagios Server / NRPE Client](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/lab_1)
 
 ### NRPE Client
 
