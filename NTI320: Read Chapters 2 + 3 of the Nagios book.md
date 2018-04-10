@@ -7,12 +7,24 @@
 
 2) *Which file(s) control who gets paged or emailed if a service goes down?*
 
+  The `contact_group` file defines who gets paged or emailed when a service goes down. This information is included in the host definition, and can also be defined in a service definition; in Nagios 3.0 if the `contact_group` isn't present in the service definition, Nagios will proceed to lookup this information in the host definition. It is essentially the “...interface between the notification system and the individual contacts.” In fact, Nagios only uses `contact_group` and not `contact` to determine who gets contacted when a service goes down.
+
 3) *What is the name of the object file that places monitoring on your client machine?*
+
+  The name of the object file that places monitoring on your client's machine is the `yo` file.
 
 4) *What is NRPE?  What is it used for?*
 
+  NRPE, or Network
+
 5) *What is a dependency?*
+
+  A dependency is a...
 
 6) *Why would you choose to configure a dependency in Nagios?*
 
-7) *Make a quick diagram of dependancies in your network.*
+  In Nagios it's a good idea to configure a dependency when...
+
+7) *Make a quick diagram of dependencies in your network.*
+
+  Here's a diagram of dependencies in my network, which...
