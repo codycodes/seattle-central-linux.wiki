@@ -7,7 +7,8 @@ Here you will find:
 TODO:
 
 - [x] Update root-level folder structure for repo
-- [ ] Add 310 & 320 files
+- [ ] Add 300 files
 - [ ] Update NTI300 folder structure
 - [ ] Finish Wiki
 - [ ] Complete Linux classes
+- [ ] Get degree

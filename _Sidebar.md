@@ -1,7 +1,7 @@
   * [Home](./Home)
   * [NTI310](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI310/)
     * Phoenix Project Readings
-      * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Read-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
+      * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
