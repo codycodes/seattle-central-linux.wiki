@@ -1,11 +1,11 @@
   * [Home](./Home)
   * [NTI310](./NTI310)
     * Phoenix Project Readings
-      * [Chapters 1, 2, and 3 of The Phoenix Project](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Read-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
-      * [Chapters 4, 5, and 6 of The Phoenix Project]()
+      * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Read-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
+      * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO - Unix & Linux SysAdmin Handbook](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
-      * [Chapter 21 - NFS of the Unix & Linux Systems Administration Handbook]()
+      * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
   * [NTI320](./NTI320)
     * [Read Chapters 2 & 3 of the Nagios book](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
