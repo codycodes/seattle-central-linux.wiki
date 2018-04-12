@@ -1,7 +1,7 @@
 
 1)	*What does LDAP stand for?*
 
-    LDAP stands for Lightweight Directory Access Protocol, but ironically it is anything but lightweight.
+    LDAP stands for Lightweight Directory Access Protocol, but ironically it is anything but lightweight to configure.
 
 2)	*Why is it used in large production environments?*
 
