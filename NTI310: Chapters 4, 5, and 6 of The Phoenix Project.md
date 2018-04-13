@@ -8,9 +8,8 @@
 
 3) *What systems will fail if Phoenix has bugs?*
 
-  If Phoenix has bugs, systems for ... will fail. These systems are crucial to...
-SAN?
+  If Phoenix has bugs, POS, or Point of Sales systems will fail. These systems are crucial to the ability for Parts Unlimited to generate revenue and thus their failure could prove to be catastrophic for the company. It's simple: if consumers are unable to pay for the products Parts Unlimited markets, there will be no capacity to make money, because the interface to do so will not be functional.
 
 4) *Why is Brent involved with the Phoenix Project?  What's his role?*
 
-  Brent is involved with the Phoenix Project as a
+  Brent is a Lead Engineer for Parts Unlimited and involved with the Phoenix Project to help provision the deployment of VMs. or Virtual Machines to the company. This virtualization project is major for the company as a whole, as Bill says “Suddenly, you don’t have to manage thousands of physical servers anymore. They’re now logical instances inside of one big-iron server or maybe even residing somewhere in the cloud.” A minor reason that Brent is involved in the Phoenix Project is that “He’s always in the middle of the important projects that IT is working on.”
