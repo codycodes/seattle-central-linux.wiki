@@ -8,19 +8,19 @@
 
 >I have included output for the words that come up before Samba by running the above command (no wonder it was chosen...)
 >
->>saccharometabolic
->>saccharometabolism
->>sacrilumbal
->>sacrilumbalis
->>sacrolumbal
->>sacrolumbalis
->>sacrolumbar
->>salambao
->>salmonberry
->>saltimbanco
->>saltimbank
->>saltimbankery
->>samba
+>>saccharometabolic  
+>>saccharometabolism  
+>>sacrilumbal  
+>>sacrilumbalis  
+>>sacrolumbal  
+>>sacrolumbalis  
+>>sacrolumbar  
+>>salambao  
+>>salmonberry  
+>>saltimbanco  
+>>saltimbank  
+>>saltimbankery  
+>>samba  
 
 
 3) *When would you use an NFS system and when would you use a SMB system for your network?*
