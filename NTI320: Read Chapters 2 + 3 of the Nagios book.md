@@ -29,4 +29,6 @@
 
   Here's a diagram of dependencies in my network, which is currently a simple server/client configuration in which my Nagios server is monitoring an NRPE client:
 
-  [[https://github.com/codycodes/Linux_at_SCC_NTI/blob/master/resources/nti320_nagios_2_3_diagram.png|alt=nagios_dependencies]]
+  <p align="center">
+  <img src="https://github.com/codycodes/Linux_at_SCC_NTI/blob/master/resources/nti320_nagios_2_3_diagram.png" alt="Nagios dependencies" />
+  </p>
