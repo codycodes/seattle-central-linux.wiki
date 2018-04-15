@@ -22,7 +22,6 @@
 >>saltimbankery  
 >>samba  
 
-
 3) *When would you use an NFS system and when would you use a SMB system for your network?*
 
 4) *What is the purpose of centralizing files on a network file system?*
