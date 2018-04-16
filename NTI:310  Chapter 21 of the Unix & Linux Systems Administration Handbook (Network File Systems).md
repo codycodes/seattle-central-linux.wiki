@@ -51,15 +51,8 @@ NFSv3 was developed and released in the early 1990s while NFSv4 dates back to 20
 
 8) *What do `nfsstat` and `netstat` each do?*
 
-`nfsstat` and `netstat`
-
-“Run nfsstat regularly to check for performance problems that might be associated with the number of nfsd threads.”
-
-Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
-
-“ nfsstat: dump NFS statistics”
-
-Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
+Most plainly, “Running `nfsstat` and `netstat` occasionally and becoming familiar with their output helps you discover NFS problems before your users do.” `nfsstat` and `netstat` are both tools which are useful in the monitoring of NFS processes on your client and server. `nfsstat` is used for dumping NFS statistics. For instance, you can use the `nfsstat -c` switch to see output for the client and the `nfsstat -s` switch to see output for the server. This command is useful for a variety of troubleshooting issues:
+  * “Run `nfsstat` regularly to check for performance problems that might be associated with the number of `nfsd` threads.”
 
 
 9) *What is automounting?  Why is it used?*
