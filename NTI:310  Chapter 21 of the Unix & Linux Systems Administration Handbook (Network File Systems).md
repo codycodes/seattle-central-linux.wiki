@@ -13,7 +13,6 @@
 >>sacrilumbal  
 >>sacrilumbalis  
 >>sacrolumbal  
->>sacrolumbalis  
 >>sacrolumbar  
 >>salambao  
 >>salmonberry  
@@ -24,11 +23,17 @@
 
 3) *When would you use an NFS system and when would you use a SMB system for your network?*
 
+The decision of whether to use an NFS system and an SMB system is purely up to the person making that decision, but there are some general ideas which most people follow. Since SMB is the protocol for file sharing which is used on Windows and macOS, in networks with hybrid Operating Systems which use Linux, it is best to use Samba for compatibility. As Windows and macOS don't officially support NFS, I'd think you're better off using Samba. That being said, if you're using Linux predominantly in your organization, NFS may be the best route.
+
 4) *What is the purpose of centralizing files on a network file system?*
+
+
 
 5) *How does LDAP integrate with NFS?*
 
 6) *What does "stateful" mean?  What about "stateless"?*
+
+  Deciding between stateful and stateless means thinking about whether you need to track the state of your files or not. There are benefits and drawbacks to using one approach over another. If a server is "stateful," it is said to be able to keep track of every file which is open across the network. In doing so complexity is introduced; the drawbacks of keeping track of state is that in order to recover when a server goes down, reconciling the last known state of the connection is required. This makes recovery difficult and slow. This drawback is absent when using stateless, where the state of files isn't tracked; the drawback of course being that files' state won't be tracked. The benefit of tracking state is that you're able to know when a file is being access and who is accessing that file. The benefit of using stateless is that you don't need to do this tracking, making it easier to recover when the file server goes down.
 
 7) *What are some of the benefits of using NFS4 over NFS3?*
 
