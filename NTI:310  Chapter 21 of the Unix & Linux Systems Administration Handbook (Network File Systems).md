@@ -42,12 +42,28 @@
 NFSv3 was developed and released in the early 1990s while NFSv4 dates back to 2003. The fourth version of NFS includes many enhancements and bug fixes from the previous versions. Some of these changes in version four include:
 
   * UNIX/Windows client support
-  * Ability to have stateful operation
+  * TCP-only operation
+  * Stateful operation & maintains information about open files & locks
   * Replication and migration support
   * Ability to configure ACLs, or Access control lists
-  * Unicode filenames support
+  * Security bolstering
+  * Unicode filenames support  
 
+8) *What do `nfsstat` and `netstat` each do?*
 
-8) *What do nfsstat and netstat each do?*
+`nfsstat` and `netstat`
+
+“Run nfsstat regularly to check for performance problems that might be associated with the number of nfsd threads.”
+
+Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
+
+“ nfsstat: dump NFS statistics”
+
+Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
+
 
 9) *What is automounting?  Why is it used?*
+
+“you should list mounts that are part of a system’s permanent configuration in /etc/fstab so that they are mounted automatically at boot time.”
+
+Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
