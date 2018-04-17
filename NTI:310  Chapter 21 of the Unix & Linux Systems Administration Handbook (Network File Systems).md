@@ -31,7 +31,7 @@
 
 5) *How does LDAP integrate with NFS?*
 
-  LDAP integrates with NFS in order to provide authentication to access/store files.
+  LDAP integrates with NFS in order to provide authentication to access/store files on an NFS server. Without some form of authentication, it would not be possible to authorize a host to mount a resource on the network. By using LDAP with NFS, we are able to accurately enforce consistency of authentication and authorization with regard to network resource access.
 
 6) *What does "stateful" mean?  What about "stateless"?*
 
@@ -51,12 +51,8 @@ NFSv3 was developed and released in the early 1990s while NFSv4 dates back to 20
 
 8) *What do `nfsstat` and `netstat` each do?*
 
-Most plainly, “Running `nfsstat` and `netstat` occasionally and becoming familiar with their output helps you discover NFS problems before your users do.” `nfsstat` and `netstat` are both tools which are useful in the monitoring of NFS processes on your client and server. `nfsstat` is used for dumping NFS statistics. For instance, you can use the `nfsstat -c` switch to see output for the client and the `nfsstat -s` switch to see output for the server. This command is useful for a variety of troubleshooting issues:
-  * “Run `nfsstat` regularly to check for performance problems that might be associated with the number of `nfsd` threads.”
-
+Most plainly, “Running `nfsstat` and `netstat` occasionally and becoming familiar with their output helps you discover NFS problems before your users do.” `nfsstat` and `netstat` are both tools which are useful in the monitoring of NFS processes on your client and server. `nfsstat` is used for dumping NFS statistics. For instance, you can use the `nfsstat -c` switch to see output for the client and the `nfsstat -s` switch to see output for the server. In general, “Run `nfsstat` regularly to check for performance problems that might be associated with the number of `nfsd` threads.” By running `netstat` you're able to check networking protocol data structures such as UDP and TCP. This can be useful to troubleshoot whether the correct services to use NFS are actually running or not; on the whole, `netstat` is a very powerful command which has many options which can be used to troubleshoot your network.
 
 9) *What is automounting?  Why is it used?*
 
-“you should list mounts that are part of a system’s permanent configuration in /etc/fstab so that they are mounted automatically at boot time.”
-
-Excerpt From: Evi Nemeth. “UNIX and Linux System Administration Handbook.” iBooks.
+Automounting, or automatic mounting, is a feature which simplifies the need to maintain the `fstab` file on multiple different hosts by mounting and unmounting filesystems as necessary and can also include the ability to create read-only replicas. This makes the process of provisioning mounts to clients scalable and makes it more efficient. An automounter actually creates a software interface which virtualizes the filesystems it mounts; when a client attempts to mount a filesystem, the virtualized filesystem intercepts the call and then determines whether to mount the filesystem the client is attempting to reach. This abstracts the process of mounting and unmounting filesystems. In general, the `automount` command reads configuration files and uses these to setup necessary `autofs` mounts then exits. But if it is passed an argument, it's also able to dynamically generate automounting information for a client. Though you can write a script to decode this configuration, “Some systems come with a handy `/etc/auto.net` executable map that takes a hostname as a key and mounts all exported filesystems on that host.” And because these scripts run dynamically, they can live in a centralized location on the NFS server. All of these automation tools can come together to make the process of mounting file systems easier and more efficient.
