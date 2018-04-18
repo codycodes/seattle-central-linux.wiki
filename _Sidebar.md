@@ -9,5 +9,5 @@
   * [NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)
     * Nagios: System and Network Monitoring
       * [Chapters 2 & 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
-      * [Chapters 4 & 5]()
+      * [Chapters 4 & 5](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-4---5-of-the-Nagios-book)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
