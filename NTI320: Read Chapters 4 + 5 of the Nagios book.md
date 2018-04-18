@@ -22,5 +22,3 @@ NRPE, or the `check_nrpe` plugin, allows Nagios to remotely execute plugins inst
 Monitoring by SNMP, or Simple Network Management Protocol, and its variety of plugins available in Nagios allows you to (with an SNMP daemon installed on the target host) “...query local resources such as processes, hard drive, and interface load.” Using the `snmp` plugin is similar to using the `check_nrpe` and `check_by_ssh` plugins, with the main difference being that the `snmp` daemon itself does the heavy-lifting that the plugins passed in to Nagios with the `check_nrpe` and `check_by_ssh` would have done; therefore it is imperative that an snmp daemon such as NET-SNMPD is installed on the target host.
 
 *6) When should you use NRPE?  When should you use Secure Shell?  When should you use Nagios Service Check Acceptor?  When should you use SNMP?*
-
-What I got from this reading is that testing with different service-checking methods primarily depends on your organizations' security requirements, but that there are also .
