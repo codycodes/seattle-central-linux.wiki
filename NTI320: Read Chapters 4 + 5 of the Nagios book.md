@@ -9,10 +9,16 @@
   2. CRITICAL
   3. UNKNOWN
 
-*3) What does check by ssh do?*
+*3) What does `check_by_ssh` do?*
+
+`check_by_ssh` is a plugin for viewing "local" resources on remote hosts via Nagios. In order to use the plugin, you must have the ability to remotely login to the target host using Public Key Authentication (logging in to the host without using a password, but rather a private key file instead.) After logging in, Nagios runs the argument provided with the command `check_by_ssh` on the target host. Nagios receives the results of the output of the `check_by_ssh` plugin, which it then processes (“...the reply corresponds to the Nagios standard and contains the status plus a line of comment text for the administrator.”)
 
 *4) What does NRPE do?*
+
+
 
 *5) What does monitoring by snmp do?*
 
 *6) When should you use NRPE?  When should you use Secure Shell?  When should you use Nagios Service Check Acceptor?  When should you use SNMP?*
+
+Testing with different service-checking methods depends on...
