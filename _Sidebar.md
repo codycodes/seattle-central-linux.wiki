@@ -3,7 +3,7 @@
     * Phoenix Project Readings
       * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
-      * [Chapters 7, 8, and 9] (https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-7,-8,-and-9-of-The-Phoenix-Project)
+      * [Chapters 7, 8, and 9](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-7,-8,-and-9-of-The-Phoenix-Project)
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
