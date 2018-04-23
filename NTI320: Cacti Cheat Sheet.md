@@ -65,19 +65,19 @@ Shown in the first column of the device view panel|FQDN or IP address of host|Re
 
 The below options were configured for a localhost running Linux (excerpt from Cacti 0.8 - Network Monitoring)
 
-> Description: CactiBox
-> Hostname: 192.168.59.128
-> Host Template: Local Linux Machine
-> Downed Device Detection: Ping and SNMP
-> Ping Method: UDP Ping
-> Ping Port: 23
-> Ping Timeout Value: 400
-> Ping Retry Count: 1
-> SNMP Version: Version 2
-> SNMP Community: Public
-> SNMP Port: 161
-> SNMP Timeout: 500
-> Maximum OID's Per Get Request: 10 (this performance function does not work if you don't use the spine poller).
+> Description: CactiBox  
+> Hostname: 192.168.59.128  
+> Host Template: Local Linux Machine  
+> Downed Device Detection: Ping and SNMP  
+> Ping Method: UDP Ping  
+> Ping Port: 23  
+> Ping Timeout Value: 400  
+> Ping Retry Count: 1  
+> SNMP Version: Version 2  
+> SNMP Community: Public  
+> SNMP Port: 161  
+> SNMP Timeout: 500  
+> Maximum OID's Per Get Request: 10 (this performance function does not work if you don't use the spine poller).  
 
 ### Troubleshooting
 
