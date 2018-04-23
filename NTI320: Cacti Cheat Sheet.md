@@ -46,6 +46,26 @@ To install these patches, use the command `patch -p1 -N < your_patch_name_here.p
 
 ## Creating devices:
 
+“Cacti can create graphs for any SNMP-enabled, network-attached devices.”
+
+“Before we add a graph, we need to add a device for which you want to create the graph. ”
+
+### Overview of options when creating a Cacti device:
+
+Description, Hostname, Host Template, Notes, Disable Host
+Shown in the first column of the device view panel, FQDN or IP address of host, Responsible for the types of data collected, Anything specific to the host, a checkbox which allows you to disable checking for the host,
+
+**Description**|**Hostname**|**Host Template**|**Notes**|**Disable Host**
+:-----:|:-----:|:-----:|:-----:|:-----:
+Shown in the first column of the device view panel|FQDN or IP address of host|Responsible for the types of data collected|Anything specific to the host|A checkbox which allows you to disable checking for the host, 
+
+### Creating your first generic SNMP-enabled device
+
+1. Click `Devices` under `Management`.
+2. Click `Add` in the top right corner to add new devices.
+3. You're required to add the names for `Description` and `Hostname`, but no other fields.
+4. The `Generic SNMP-enabled host` template can be selected; any device-specific templates can be configured later as necessary. It's important to note that any graphs and queries can be added later to your newly created device.
+
 
 ## Adding graphs
 
