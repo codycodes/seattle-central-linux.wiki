@@ -2,7 +2,50 @@
 
 ### Getting started with Cacti:
 
-## Creating devices
+#### Required dependencies:
+
+* Web server such as `Apache`
+* >= `PHP 4.3.6`
+* >= `MySQL4.1.x`
+  * `php5-mysql`
+* `NET-SNMP`
+  * `php5-snmp`
+* >= `RRDTool1.0.49`
+
+You can verify your web server install by going to http://localhost from any web browser on your server, or by going to http://your.public.ip.here and seeing if a page loads or not.
+
+You can test that PHP is installed an working by creating the file `/var/www/info.php`, which contains this code:
+
+><?php
+>
+>phpinfo();
+>
+>?>
+
+You can verify the PHP output by going to the following link: http://localhost/info.php or http://your.public.ip.here/info.php. Ensure that the `MySQL` module and `SNMP` modules are showing as loaded on the `info.php` page; if not, issue the `systemctl reload httpd` command and check again.
+
+
+#### Installing Cacti:
+
+You can install Cacti in one of two ways:
+1. By compiling it from source.
+  * This is harder and takes more time, but gives you total control over the update process and ensures you're able to get the latest release. The downside is that you need to update Cacti yourself which may result in missed updates which include things security patches and bug fixes.
+2. Or by installing it as a binary package.
+  * This is easier and takes less time, but takes away the amount of control you'd be able to have with source-compiling and also doesn't ensure that you'll get the latest version of Cacti. You're able to upgrade Cacti easily with less commands using this method, and thus reduce potential discovered security vulnerabilities.
+
+During installation, if you use the <>, you'll be asked to configure some options which will end with Cacti talking to your MySQL and creating a user and a database in which it'll work. If there's an issue when configuring your Cacti, you can use the command `dpkg-reconfigure cacti` to change your configuration. You can now complete the configuration process by going to http://localhost/cacti, or http://your.public.ip.here/cacti and configuring the correct paths for Cacti's required dependencies.
+
+After configuration, you can login to your Cacti server by going to http://localhost/cacti/index.php,  or http://your.public.ip.here/cacti/index.php; the default username and password fields are both `admin`.
+
+
+#### Patching:
+
+“Patches are the fixes for an existing installation of Cacti. You should always keep a eye on http://cacti.net/download_patches.php, so that you are not missing any patches.”
+
+To install these patches, use the command `patch -p1 -N < your_patch_name_here.patch`
+
+## Creating devices:
+
 
 ## Adding graphs
 
