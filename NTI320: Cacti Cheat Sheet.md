@@ -63,7 +63,7 @@ Shown in the first column of the device view panel|FQDN or IP address of host|Re
 3. You're required to add the names for `Description` and `Hostname`, but no other fields.
 4. The `Generic SNMP-enabled host` template can be selected; any device-specific templates can be configured later as necessary. It's important to note that any graphs and queries can be added later to your newly created device.
 
-## Example options
+### Example options
 
 The below options were configured for a localhost running Linux (excerpt from Cacti 0.8 - Network Monitoring)
 
@@ -81,7 +81,16 @@ The below options were configured for a localhost running Linux (excerpt from Ca
 > SNMP Timeout: 500
 > Maximum OID's Per Get Request: 10 (this performance function does not work if you don't use the spine poller).
 
+### Troubleshooting
+
+After creating your device, if you see an SNMP error, you can run this command to diagnose:
+
+`snmpwalk -v 2c -c public <your.ip.address.here> sysUpTimeInstance`
+
+If SNMP is installed and correctly configured on your client, you'll receive information which describes your client machine on your Cacti server.
 
 ## Adding graphs
+
+In order to create a graph, you'll need to have selected a template when creating your host in the previous, section ([Creating Devices](#creating-devices)) 
 
 ## Installing SNMP
