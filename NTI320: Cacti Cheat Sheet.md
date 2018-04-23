@@ -4,13 +4,13 @@
 
 #### Required dependencies:
 
-* Web server such as `Apache`
-* >= `PHP 4.3.6`
-* >= `MySQL4.1.x`
+*  Web server such as `Apache`
+*  >= `PHP 4.3.6`
+*  >= `MySQL4.1.x`
   * `php5-mysql`
-* `NET-SNMP`
-  * `php5-snmp`
-* >= `RRDTool1.0.49`
+*  `NET-SNMP`
+  *  `php5-snmp`
+*  >= `RRDTool1.0.49`
 
 You can verify your web server install by going to http://localhost from any web browser on your server, or by going to http://your.public.ip.here and seeing if a page loads or not.
 
