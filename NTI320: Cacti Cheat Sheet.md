@@ -91,6 +91,8 @@ If SNMP is installed and correctly configured on your client, you'll receive inf
 
 ## Adding graphs
 
-In order to create a graph, you'll need to have selected a template when creating your host in the previous, section ([Creating Devices](#creating-devices)) 
+In order to create a graph, you'll need to have selected a template when creating your host in the previous, section ([Creating Devices](#creating-devices))
 
 ## Installing SNMP
+
+It is best to use either `SNMP 2c` or `SNMP 3`, and avoid using the first version. As stated in Cacti 0.8 - Network Monitoring, “The Cacti Group recommends version 2c for ease of use and general support.”
