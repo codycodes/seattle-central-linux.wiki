@@ -46,9 +46,7 @@ To install these patches, use the command `patch -p1 -N < your_patch_name_here.p
 
 ## Creating devices:
 
-“Cacti can create graphs for any SNMP-enabled, network-attached devices.”
-
-“Before we add a graph, we need to add a device for which you want to create the graph. ”
+_Cacti can create graphs for any SNMP-enabled, network-attached devices._
 
 ### Basic options when creating a Cacti device
 
@@ -93,6 +91,18 @@ If SNMP is installed and correctly configured on your client, you'll receive inf
 
 In order to create a graph, you'll need to have selected a template when creating your host in the previous, section ([Creating Devices](#creating-devices))
 
+You're able to create graphs in two ways:
+1. From the Console select `New Graphs` (which is under `Create`).
+2. If you're in the editing mode of the device, click `Create Graph for this Host`.
+
+Now you'll see _Graph Templates_ and/or _Data Query_ sections, which you can use to add data to your graph. After checking the options, click the `Create` button. On the next form you'll be able can choose visual features of the graph as well as other options, depending on what you chose for the previous sections.
+
 ## Installing SNMP
 
 It is best to use either `SNMP 2c` or `SNMP 3`, and avoid using the first version. As stated in Cacti 0.8 - Network Monitoring, “The Cacti Group recommends version 2c for ease of use and general support.”
+
+### Execution types of SNMP
+
+**External SNMP**|**Internal SNMP**|**Spine SNMP**
+:-----:|:-----:|:-----:
+Call Net-SNMP via its binaries|Call Net-SNMP via PHP or ucd-snmp during compile-time (SNMPv1 only)|Link and call Net-SNMP/usd-snmp via its API
