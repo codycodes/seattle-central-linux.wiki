@@ -16,11 +16,11 @@ You can verify your web server install by going to http://localhost from any web
 
 You can test that PHP is installed an working by creating the file `/var/www/info.php`, in which you'll input this code:
 
->`<?php`
->`  `
->`phpinfo();`
->`  `
->`?>  `
+>`<?php`  
+>  
+>`phpinfo();`  
+>  
+>`?>`  
 
 You can verify the PHP output by going to the following link: http://localhost/info.php or http://your.public.ip.here/info.php. Ensure that the `MySQL` module and `SNMP` modules are showing as loaded on the `info.php` page; if not, issue the `systemctl reload httpd` command and check again.
 
