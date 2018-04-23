@@ -50,14 +50,11 @@ To install these patches, use the command `patch -p1 -N < your_patch_name_here.p
 
 “Before we add a graph, we need to add a device for which you want to create the graph. ”
 
-### Overview of options when creating a Cacti device:
-
-Description, Hostname, Host Template, Notes, Disable Host
-Shown in the first column of the device view panel, FQDN or IP address of host, Responsible for the types of data collected, Anything specific to the host, a checkbox which allows you to disable checking for the host,
+### Basic options when creating a Cacti device
 
 **Description**|**Hostname**|**Host Template**|**Notes**|**Disable Host**
 :-----:|:-----:|:-----:|:-----:|:-----:
-Shown in the first column of the device view panel|FQDN or IP address of host|Responsible for the types of data collected|Anything specific to the host|A checkbox which allows you to disable checking for the host, 
+Shown in the first column of the device view panel|FQDN or IP address of host|Responsible for the types of data collected|Anything specific to the host|A checkbox which allows you to disable checking for the host
 
 ### Creating your first generic SNMP-enabled device
 
@@ -65,6 +62,24 @@ Shown in the first column of the device view panel|FQDN or IP address of host|Re
 2. Click `Add` in the top right corner to add new devices.
 3. You're required to add the names for `Description` and `Hostname`, but no other fields.
 4. The `Generic SNMP-enabled host` template can be selected; any device-specific templates can be configured later as necessary. It's important to note that any graphs and queries can be added later to your newly created device.
+
+## Example options
+
+The below options were configured for a localhost running Linux (excerpt from Cacti 0.8 - Network Monitoring)
+
+> Description: CactiBox
+> Hostname: 192.168.59.128
+> Host Template: Local Linux Machine
+> Downed Device Detection: Ping and SNMP
+> Ping Method: UDP Ping
+> Ping Port: 23
+> Ping Timeout Value: 400
+> Ping Retry Count: 1
+> SNMP Version: Version 2
+> SNMP Community: Public
+> SNMP Port: 161
+> SNMP Timeout: 500
+> Maximum OID's Per Get Request: 10 (this performance function does not work if you don't use the spine poller).
 
 
 ## Adding graphs
