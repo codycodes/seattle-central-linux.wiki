@@ -1,6 +1,4 @@
-## Cacti Cheat Sheet
-
-### Getting started with Cacti
+## Getting started with Cacti
 
 #### Required dependencies
 
