@@ -1,8 +1,8 @@
 ## Cacti Cheat Sheet
 
-### Getting started with Cacti:
+### Getting started with Cacti
 
-#### Required dependencies:
+#### Required dependencies
 
 * Web server such as `Apache`
 * &gt;= `PHP 4.3.6`
@@ -35,7 +35,7 @@ To install Net-SNMP, use the `apt-get install snmp php5-snmp`or equivalent comma
 :-----:|:-----:|:-----:
 Call Net-SNMP via its binaries|Call Net-SNMP via PHP or ucd-snmp during compile-time (SNMPv1 only)|Link and call Net-SNMP/usd-snmp via its API
 
-#### Installing Cacti:
+#### Installing Cacti
 
 You can install Cacti in one of two ways:
 1. By compiling it from source.
@@ -48,13 +48,13 @@ During installation, if you use the <>, you'll be asked to configure some option
 After configuration, you can login to your Cacti server by going to http://localhost/cacti/index.php,  or http://your.public.ip.here/cacti/index.php; the default username and password fields are both `admin`.
 
 
-#### Patching:
+#### Patching
 
 “Patches are the fixes for an existing installation of Cacti. You should always keep a eye on http://cacti.net/download_patches.php, so that you are not missing any patches.”
 
 To install these patches, use the command `patch -p1 -N < your_patch_name_here.patch`
 
-## Creating devices:
+## Creating devices
 
 _Cacti can create graphs for any SNMP-enabled, network-attached devices._
 
