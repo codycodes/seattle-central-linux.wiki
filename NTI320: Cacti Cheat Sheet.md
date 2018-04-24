@@ -23,6 +23,18 @@ You can test that PHP is installed an working by creating the file `/var/www/inf
 You can verify the PHP output by going to the following link: http://localhost/info.php or http://your.public.ip.here/info.php. Ensure that the `MySQL` module and `SNMP` modules are showing as loaded on the `info.php` page; if not, issue the `systemctl reload httpd` command and check again.
 
 
+## Installing SNMP
+
+It is best to use either `SNMP 2c` or `SNMP 3`, and avoid using the first version. As stated in Cacti 0.8 - Network Monitoring, “The Cacti Group recommends version 2c for ease of use and general support.”
+
+To install Net-SNMP, use the `apt-get install snmp php5-snmp`or equivalent command for your Linux distribution. Restart your web server after using the appropriate command (e.g. `systemctl reload httpd`)
+
+### Execution types of SNMP
+
+**External SNMP**|**Internal SNMP**|**Spine SNMP**
+:-----:|:-----:|:-----:
+Call Net-SNMP via its binaries|Call Net-SNMP via PHP or ucd-snmp during compile-time (SNMPv1 only)|Link and call Net-SNMP/usd-snmp via its API
+
 #### Installing Cacti:
 
 You can install Cacti in one of two ways:
@@ -95,12 +107,15 @@ You're able to create graphs in two ways:
 
 Now you'll see _Graph Templates_ and/or _Data Query_ sections, which you can use to add data to your graph. After checking the options, click the `Create` button. On the next form you'll be able can choose visual features of the graph as well as other options, depending on what you chose for the previous sections.
 
-## Installing SNMP
+### Organizing graphs
 
-It is best to use either `SNMP 2c` or `SNMP 3`, and avoid using the first version. As stated in Cacti 0.8 - Network Monitoring, “The Cacti Group recommends version 2c for ease of use and general support.”
+* Graphs are created in a hierarchical tree structure.
+* Each graph tree contains zero or more branches containing hosts or individual graphs.
+* Allows for graphs to be sorted in different ways based on sorting methodology.
 
-### Execution types of SNMP
 
-**External SNMP**|**Internal SNMP**|**Spine SNMP**
-:-----:|:-----:|:-----:
-Call Net-SNMP via its binaries|Call Net-SNMP via PHP or ucd-snmp during compile-time (SNMPv1 only)|Link and call Net-SNMP/usd-snmp via its API
+To create graph trees, click `Graph Trees` (under management). Now click `add` to create a new graph tree. The following sorting methods are available to choose from when creating a graph tree:
+
+**Manual**|**Alphabetic**|**Numeric**|**Natural**
+:-----:|:-----:|:-----:|:-----:
+Ability to re-order and graph/device in the tree|Alphabetically ordered|Numerically ordered|Alphanumerically ordered
