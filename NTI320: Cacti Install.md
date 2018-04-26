@@ -16,8 +16,7 @@ During installation, you may be asked to configure some options which will end w
 
 Begin by installing and enabling the `cacti`, `mariadb-server`, `php`, `php-process`, and `php-gd` packages:
 
-`
-yum -y install cacti
+`yum -y install cacti
 yum -y install mariadb-server
 yum -y install php-process php-gd php
 
@@ -36,8 +35,7 @@ This will push the timezones from your linux host into your mysql database.
 
 This file will allow you to authorize your cacti user to your mysql database and configure a timezone option. Take care to also replace this configuration with your password by replacing `*****`:
 
-`
-echo "create database cacti;
+`echo "create database cacti;
 GRANT ALL ON cacti.* TO cacti@localhost IDENTIFIED BY '*****';
 FLUSH privileges;
 
@@ -49,9 +47,11 @@ Run this command for the changes to take effect:
 `mysql -u root -p < cacti_auth.sql`
 
 This package will list the latest queries at the top and filter them to ensure that `cacti.sql` is listed:
+
 `rpm -ql cacti | grep cacti.sql`
 
 After verifying that `cacti.sql` is listed in the previous command, go ahead and insert that data into your mysql database:
+
 `mysql -u cacti -p cacti < /usr/share/doc/cacti-1.0.4/cacti.sql`
 
 In this configuration we're using a default user of `cactiuser`. We'll update our password and keep the username the same. To do this we'll need to edit the following php file:
@@ -59,7 +59,8 @@ In this configuration we're using a default user of `cactiuser`. We'll update ou
 `sed -i.bak "s,\$database_password = cactiuser,\$database_password = $cacti_password,g" /etc/cacti/db.php`
 
 In order to access our Cacti web interface, we'll need to change this Apache configuration as follows:
-`sed -i 's/Require host localhost/Require all granted/g' /etc/httpd/conf.d/cacti.conf`
+
+> sed -i 's/Require host localhost/Require all granted/g'  /etc/httpd/conf.d/cacti.conf`
 
 You can now reload `httpd`, which will check for changed files and reinitialize them as necessary:
 
@@ -71,7 +72,7 @@ To bring cacti to life, we'll need to enable a cron job which runs every five mi
 
 As necessary now, we'll remove SELinux to ensure that cacti runs properly. Input the following commands below:
 
-`sed -i 's,SELINUX=enforcing,SELINUX=disabled,g' /etc/sysconfig/selinux`
+`sed -i 's,SELINUX=enforcing,SELINUX=disabled,g' /etc/sysconfig/selinux`  
 `setenforce 0`
 
 
