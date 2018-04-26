@@ -73,3 +73,10 @@ As necessary now, we'll remove SELinux to ensure that cacti runs properly. Input
 
 `sed -i 's,SELINUX=enforcing,SELINUX=disabled,g' /etc/sysconfig/selinux`
 `setenforce 0`
+
+
+#### Accessing the web interface
+
+You can now complete the configuration process by going to http://localhost/cacti, or http://your.public.ip.here/cacti
+
+After configuration, you can login to your Cacti server by going to http://localhost/cacti/index.php,  or http://your.public.ip.here/cacti/index.php
