@@ -41,7 +41,7 @@ You can install Cacti in one of two ways:
 2. Or by installing it as a binary package.
   * This is easier and takes less time, but takes away the amount of control you'd be able to have with source-compiling and also doesn't ensure that you'll get the latest version of Cacti. You're able to upgrade Cacti easily with less commands using this method, and thus reduce potential discovered security vulnerabilities.
 
-During installation, if you use the <>, you'll be asked to configure some options which will end with Cacti talking to your MySQL and creating a user and a database in which it'll work. If there's an issue when configuring your Cacti, you can use the command `dpkg-reconfigure cacti` to change your configuration. You can now complete the configuration process by going to http://localhost/cacti, or http://your.public.ip.here/cacti and configuring the correct paths for Cacti's required dependencies.
+During installation, you may be asked to configure some options which will end with Cacti talking to your MySQL and creating a user and a database in which it'll work. If there's an issue when configuring your Cacti, you can use the command `dpkg-reconfigure cacti` to change your configuration. You can now complete the configuration process by going to http://localhost/cacti, or http://your.public.ip.here/cacti and configuring the correct paths for Cacti's required dependencies.
 
 After configuration, you can login to your Cacti server by going to http://localhost/cacti/index.php,  or http://your.public.ip.here/cacti/index.php; the default username and password fields are both `admin`.
 
