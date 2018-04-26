@@ -16,14 +16,13 @@ During installation, you may be asked to configure some options which will end w
 
 Begin by installing and enabling the `cacti`, `mariadb-server`, `php`, `php-process`, and `php-gd` packages:
 
-`yum -y install cacti
-yum -y install mariadb-server
-yum -y install php-process php-gd php
+> yum -y install cacti  
+> yum -y install mariadb-server  
+> yum -y install php-process php-gd php  
 
-systemctl enable mariadb && systemctl start mariadb
-systemctl enable httpd && systemctl start httpd
-systemctl enable snmpd && systemctl start snmpd
-`
+> systemctl enable mariadb && systemctl start mariadb  
+> systemctl enable httpd && systemctl start httpd  
+> systemctl enable snmpd && systemctl start snmpd  
 
 The following command allows you to set a password for your mysql backend. Replace `*****` with your chosen password.
 
