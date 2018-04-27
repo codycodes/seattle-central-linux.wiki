@@ -4,7 +4,7 @@
       * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
       * [Chapters 7, 8, and 9](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-7,-8,-and-9-of-The-Phoenix-Project)
-      * [Chapters 10, 11, and 12]()
+      * [Chapters 10, 11, and 12](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-10,-11,-and-12-of-The-Phoenix-Project)
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
@@ -14,5 +14,7 @@
     * Nagios: System and Network Monitoring
       * [Chapters 2 & 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
       * [Chapters 4 & 5](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-4---5-of-the-Nagios-book)
+    * Class Notes
+      * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
     * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
