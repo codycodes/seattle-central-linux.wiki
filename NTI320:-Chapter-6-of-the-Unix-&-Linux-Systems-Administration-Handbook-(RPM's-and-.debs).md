@@ -25,4 +25,4 @@
 
   Since APT can install both RPM and .deb, on Ubuntu or CentOS you're able to edit the file /etc/apt/sources.list to configure repositories (given APT is installed on the machine); you'll then want to run the apt-update command for the changes to take effect.
 
-  A RedHat or CentOS exclusive, for YUM you'll want to edit the file /etc/yum.conf to configure repositories.
+  A RedHat or CentOS exclusive, for YUM you'll want to edit the file /etc/yum.repos.d/ to configure repositories.
