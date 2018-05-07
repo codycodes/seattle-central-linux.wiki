@@ -19,3 +19,4 @@
       * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
     * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
+    * [RedHat Developers - RPM Packaging Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:Redhat-Developers-RPM-packaging-guide-reading)

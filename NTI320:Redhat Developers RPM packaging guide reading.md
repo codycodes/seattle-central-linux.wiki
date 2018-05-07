@@ -1,29 +1,31 @@
-*What is the difference between bello, pello, and cello?*
+**What is the difference between bello, pello, and cello?**
 
-* `bello` = bash
+In this case, the differences are as follows:
+
+* `bello` = bash - The program is interpreted by raw interpreting.
 
 > #!/bin/bash  
 > printf "Hello World\n"  
 
- * The program is natively compiled.
+* `pello` = python - The program is interpreted by byte compiling.
 
-* `pello` = python
+> #!/usr/bin/env python  
+> print("Hello World")  
 
+* `cello` = C (also an instrument) - The program is natively compiled.
 
- * The program is interpreted by raw interpreting.
+> #include <stdio.h>  
+> int main(void) {  
+>  printf("Hello World\n");  
+>  return 0;  
+> }  
 
-* `cello` = C (also an instrument)
-
-
- * The program is interpreted by byte compiling.
-
-
-*What is source code?*
+**What is source code?**
 
 Source code is the pre-compiled human-readable version of code which you typically see when you're writing and reading it on a computer screen. At its most fundamental level it is an abstracted form of the instructions which you are specifying the computer to carry out. It is written with a programming language such as C, bash, python, or countless others!
 
 
-*What is natively compiled code?  Interpreted code? Byte compiled code?*
+**What is natively compiled code?  Interpreted code? Byte compiled code?**
 
 The process of taking human-readable source code and transforming it into machine-code instructions can be boiled down to three possibilities:
 
@@ -34,14 +36,14 @@ The process of taking human-readable source code and transforming it into machin
 3. To drill down deeper, byte compiled code is part of the interpreted code family, with the main difference being that there is an intermediary compilation process which occurs between the time you run your program and the time your instruction is executed; executing code this way is an intermediary between natively compiled code and interpreted code in that you're not compiling your entire program, but potentially just a single instruction, which is then processed by the Language Virtual Machine. Using byte is typically faster than raw-interpreting.
 
 
-*How do you make a software license?*
+**How do you make a software license?**
 
 Software should always be distributed with a software license; to make a license file, you'll want to choose a license and put the text of the license into a `LICENSE` file which can then be distributed with the source code for the program. Once you have the `LICENSE` file on your computer, you're able to use it in conjunction with source code for your program and distribute it first by creating a gzip-compressed _tarball_ of all the files. For example with the pello program above, after creating all files for the program (including the `LICENSE` file), you can move them all to the same folder and generate the _tarball_ with the following command:
 
 `tar -cvzf pello-1.1.1.tar.gz pello-1.1.1` , where 1.1.1 is the version of `pello`.
 
 
-*What is the purpose of each of the directories listed below:*
+**What is the purpose of each of the directories listed below:**
 >/home/user/rpmbuild/  
 >|-- BUILD  
 >|-- RPMS  
