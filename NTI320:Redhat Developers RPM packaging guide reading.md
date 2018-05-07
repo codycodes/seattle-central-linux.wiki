@@ -2,17 +2,17 @@
 
 In this case, the differences are as follows:
 
-* `bello` = bash - The program is interpreted by raw interpreting.
+* `bello` = bash - The program is interpreted by raw interpreting. This means that the source code does not need to be built, rather it only needs to be installed.
 
 > #!/bin/bash  
 > printf "Hello World\n"  
 
-* `pello` = python - The program is interpreted by byte compiling.
+* `pello` = python - The program is interpreted by byte compiling. Demonstrates the bytecode compiling of source code into multiple files and then installing those pre-optimized files.
 
 > #!/usr/bin/env python  
 > print("Hello World")  
 
-* `cello` = C (also an instrument) - The program is natively compiled.
+* `cello` = C (also an instrument) - The program is natively compiled. This is the process of compiling source code into machine code and installing the resulting executables.
 
 > #include <stdio.h>  
 > int main(void) {  
@@ -57,9 +57,9 @@ The purpose of each of these directories is as follows:
 :-----:|:-----:
 `BUILD`| Useful for investigating when builds fail; various `%buildroot` directories provide additional information to logs when packages are built.
 `RPMS`| Storage for binary RPMs which are organized by architecture (e.g. `noarch` or `x86\_64`).
-`SOURCES`| Packager stores compressed source code archives and packages here
+`SOURCES`| Packager stores compressed source code archives and packages here.
 `SPECS`| Where the packager stores `SPEC` files.
-`SRPMS`| If the command `rpmbuild` is used to build an *SRPM* or *Source RPM* rather than a binary RPM
+`SRPMS`| If the command `rpmbuild` is used to build an *SRPM* or *Source RPM* rather than a binary RPM.
 
 You can use the command `rpmdev-setuptree` if you've installed some or all the following packages:
 
