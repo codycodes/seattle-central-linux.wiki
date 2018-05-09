@@ -1,31 +1,18 @@
 ### Response to [DevOpsDays Seattle 2017: The Top Things I’ve Learned Since The Phoenix Project Came Out by Gene Kim](https://www.youtube.com/watch?v=yIlNTnA-zUs)
 
-* DevOps movement is urgent.
-  * Technology value when you apply LEAN principles.
+  Watching this talk from Gene Kim was like entering a DevOps gauntlet. There were many concepts and statistics which were covered within the 30 minute duration of his talk; I feel like most of them were useful and directly applicable to me, and some of them weren't.
 
-The surprise of how much high performers are massively outperforming their peers: 200x more frequent deployment, and 2500x faster lead times than their peers, with 1/3 the rate of failure to boot. When things go wrong, it takes the performers 1/24 of the time to recover. The goal is smaller deployments more frequently.
+  I was surprised about how much high performers are massively outperforming their peers: 200x more frequent deployment, and 2500x faster lead times than their peers, with 1/3 the rate of failure to boot. When things go wrong, it takes the performers 1/24 of the time to recover. I feel like I don't truly understand these numbers currently because I have not worked yet as a software developer. What I did understand was that “the goal is smaller deployments more frequently,” and the generalized result of which is the ability to better able to control unplanned work (which I can definitely relate to the Phoenix Project). Also that DevOps is mutually beneficial to developers as much as it is to operations. Dev and Ops... we're both engineers.
 
-Better able to control unplanned work as a result, which I can definitely relate to the Phoenix Project.
+  There was an interesting indicator talked about which is the number of deploys per day vs. lead time. *Lead time* is apparently the best indicator of internal quality, external customer satisfaction, and employee happiness. What is lead time, you ask? For manufacturing, it's how fast can we go from materials to finished goods shipped out of the plants? For code, it's how long does it take to go from code committed to code successfully running in production? This ends up being crucial, since testing/ops needs to be able to get the feedback back to the coders so that to fix issues. Generally, the lower the lead time the faster the feedback loop is able to occur.
 
-DevOps is mutually beneficial to developers as much as it is to operations.
+  For developers, I like the parts about systems and architecture. Steven J. Spear, a senior lecturer writes: “While designing perfectly safe conditions is potentially impossible, we are close to being able to achieve safe systems.” He goes on to state the most important things are that we must see problems as they occur. We must swarm and solve problems to create new knowledge. We must then spread new knowledge throughout the organization. Finally, leaders create new leaders. I'm able to connect this to what was later discussed about Conway's Law: fully empower developers to make changes that wouldn't break things. As a result reliability will go up and lead time will go down. The realization is that the organization and the architecture of our software must be congruent. To end this part, an interesting quote was “You are only as smart as the average of the top five people you hang out with.”
 
-Chat is an O(n^3) - Took them a year to make FB Chat
-They'd deploy to trunk in the middle of the day, every day. Every chat session was a test session so that they'd be able to simulate the load while they're building the application. Facebook did a dark launch which allowed users to go from 0 to 70 million overnight.
+  Here's some quick last things I found fascinating about the talk:
 
-Deploy every day. Code deployment time went from 14 days to one day. 1pm on day one. And the customer gets the feature in half the time! We found that when we
-
-Dev and Ops, we're both engineers.
-
-Deploys per day vs. lead time
-
-Best indicator of internal quality, external customer satisfaction, and employee happiness.
-Mfg. how fast can we go from materials to goods finishing the plants?
-For code: how long does it take to go from code committed to code successfully running in production? And testing needs to be able to get the feedback to the coders so that they're able to fix the issues. The lower the lead time the faster the feedback loop is able to occur.
-
-Conway's Law: fully empower developers to make changes that wouldn't break things. As a result reliability went up and lead time went down. The realization is that the organization and the architecture of our software must be congruent; reduce handoffs
-
-While designing perfectly safe conditions is potentially impossible, we are close to being able to achieve safe systems. We must see problems as they occur. We must swarm and solve problems to create new knowledge. We must then spread new knowledge throughout the organization. Finally, leaders create new leaders.
-
+  * Single shared source-code repo. We put our best code into this one repo so that you're able to have the best experience.
+  * Blameless postmortem - Prevention requires honesty, and honesty requires safety.
+  * DevOps is for everyone, not just the unicorns.
 
 ### Response to [DevOpsDays Seattle 2017: Continuous Delivery Sounds Great But It Won’t Work Here by Jez Humble](https://www.youtube.com/watch?v=NNLBmbaZgkI)
 
