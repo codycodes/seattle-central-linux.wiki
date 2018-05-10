@@ -9,6 +9,7 @@
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
+    * [DevOps Days Response](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-EC---DevOpsDays-Response)
   * [NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)
     * Cacti 0.8 Network Monitoring
       * [Chapters 2 & 3 - Cheat Sheet](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Cheat-Sheet)
@@ -20,3 +21,4 @@
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
     * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
     * [RedHat Developers - RPM Packaging Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:Redhat-Developers-RPM-packaging-guide-reading)
+    * [Magic Behind `configure`, `make`, `make install` Reading](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-EC---Response-to-The-magic-behind-configure,-make,-make-install)
