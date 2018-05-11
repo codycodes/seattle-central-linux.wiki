@@ -10,6 +10,9 @@
     * Unix & Linux Systems Administration Handbook Readings
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
+    * Partner Code Reviews
+      * [5-2-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-2-18)
+      * [5-9-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-9-18)
     * [DevOps Days Response](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-EC---DevOpsDays-Response)
   * [NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)
     * Cacti 0.8 Network Monitoring
