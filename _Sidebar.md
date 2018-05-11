@@ -1,13 +1,13 @@
   * [Home](./Home)
   * **[NTI310](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI310/)**
-    * Phoenix Project Readings
+    * Phoenix Project
       * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
       * [Chapters 7, 8, and 9](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-7,-8,-and-9-of-The-Phoenix-Project)
       * [Chapters 10, 11, and 12](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-10,-11,-and-12-of-The-Phoenix-Project)
       * [Chapters 13, 14, and 15](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-13,-14,-15-of-The-Phoenix-Project)
       * [Chapters 16, 17, 18, and 19](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-16,-17,-18,-19-of-The-Phoenix-Project)
-    * Unix & Linux Systems Administration Handbook Readings
+    * Unix & Linux Systems Administration Handbook
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
     * Partner Code Reviews
