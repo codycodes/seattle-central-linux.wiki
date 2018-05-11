@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [NTI310](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI310/)
+  * **[NTI310](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI310/)**
     * Phoenix Project Readings
       * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
@@ -14,7 +14,7 @@
       * [5-2-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-2-18)
       * [5-9-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-9-18)
     * [DevOps Days Response](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-EC---DevOpsDays-Response)
-  * [NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)
+  * **[NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)**
     * Cacti 0.8 Network Monitoring
       * [Chapters 2 & 3 - Cheat Sheet](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Cheat-Sheet)
     * Nagios: System and Network Monitoring
