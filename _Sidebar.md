@@ -1,5 +1,10 @@
   * [Home](./Home)
   * **[NTI310](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI310/)**
+    * Partner Code Reviews
+      * [5-2-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-2-18)
+      * [5-9-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-9-18)
+    * Extra Credit
+      * [DevOps Days Response](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-EC---DevOpsDays-Response)
     * Phoenix Project
       * [Chapters 1, 2, and 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-1,-2,-and-3-of-The-Phoenix-Project)
       * [Chapters 4, 5, and 6](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapters-4,-5,-and-6-of-The-Phoenix-Project)
@@ -10,19 +15,17 @@
     * Unix & Linux Systems Administration Handbook
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
-    * Partner Code Reviews
-      * [5-2-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-2-18)
-      * [5-9-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Partner-Code-Review-05-9-18)
-    * [DevOps Days Response](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-EC---DevOpsDays-Response)
+
   * **[NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)**
     * Cacti 0.8 Network Monitoring
       * [Chapters 2 & 3 - Cheat Sheet](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Cheat-Sheet)
+    * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
+    * Class Notes
+      * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)  
+    * Extra Credit
+      * [Magic Behind `configure`, `make`, `make install` Reading](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-EC---Response-to-The-magic-behind-configure,-make,-make-install)
     * Nagios: System and Network Monitoring
       * [Chapters 2 & 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
       * [Chapters 4 & 5](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-4---5-of-the-Nagios-book)
-    * Class Notes
-      * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
-    * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
     * [RedHat Developers - RPM Packaging Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:Redhat-Developers-RPM-packaging-guide-reading)
-    * [Magic Behind `configure`, `make`, `make install` Reading](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-EC---Response-to-The-magic-behind-configure,-make,-make-install)
