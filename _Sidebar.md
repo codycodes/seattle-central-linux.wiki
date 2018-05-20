@@ -16,6 +16,7 @@
     * Unix & Linux Systems Administration Handbook
       * [Chapter 17 - SSO](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-17---SSO---Unix-&-Linux-SysAdmin-Handbook)
       * [Chapter 21 - NFS](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:310--Chapter-21-of-the-Unix-&-Linux-Systems-Administration-Handbook-(Network-File-Systems))
+      * [Chapter 26 - Continuous Integration & Delivery](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI310:-Chapter-26---Continuous-Integration-&-Delivery)
 
   * **[NTI320](https://github.com/codycodes/Linux_at_SCC_NTI/tree/master/NTI320/)**
     * Cacti 0.8 Network Monitoring
