@@ -1,9 +1,29 @@
 ### Read the sections and pick two monitors to describe
 
-*How do they work?*
+The monitors I'm choosing to describe are...
 
-*What do they check?*
+1.
 
-*Are they compiled code or scripted code?*
+*How does it work?*
+
+
+*What do it check?*
+
+
+*Is it compiled code or scripted code?*
+
+
+2.
+
+*How does it work?*
+
+
+*What do it check?*
+
+
+*Is it compiled code or scripted code?*
+
+
+### Reflection
 
 *What have you learned from the study of these monitors that you can use to create your own?*
