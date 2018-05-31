@@ -25,11 +25,10 @@
     * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
     * Class Notes
       * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)  
-    * Extra Credit
-      * [Magic Behind `configure`, `make`, `make install` Reading](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-EC---Response-to-The-magic-behind-configure,-make,-make-install)
     * Nagios: System and Network Monitoring
       * [Chapters 2 & 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
       * [Chapters 4 & 5](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-4---5-of-the-Nagios-book)
+      * [Section 5.3 - 6.12](/Users/codes/__SCHOOL/Linux_at_SCC_NTI.wiki/NTI320: Read Section 5.3 - 6.12 of the Nagios book.md)
     * [Nagios Check Commands Diagram](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Nagios-Check-Command-Diagram)
     * [NRPE Testing Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-NRPE-Testing)
     * [RedHat Developers - RPM Packaging Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:Redhat-Developers-RPM-packaging-guide-reading)
