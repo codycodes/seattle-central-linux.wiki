@@ -1,6 +1,6 @@
 ### Read the sections and pick two monitors to describe
 
-The monitors I'm choosing to describe are `check_ftp` and `check_ssh`
+The monitors I'm choosing to describe are `check_ftp` and `check_pgsql`
 
 ## 1. `check_ftp`
 
@@ -19,15 +19,20 @@ The plugin for `check_ftp` really just acts as a symbolic link to the `check_htt
 The symbolic link of `check_ftp` to `check_http` is scripted code (the `ln -s` command), but the compilation step is very much more up for debate. When I checked `check_ftp`, I learned that this is written in Perl, which has different interpretations which can each be argued (see [this Stack Overflow post](http://bit.ly/2J4NUkv)). I would say that Perl is interpreted, since at its core in versions of Perl <=5 there's no "translation" step of going from human-readable code to byte-code; it's just interpreted. Perl 6 on the other hand, **is** compiled to byte-code.
 
 
-## 2. `check_ssh`
+## 2. `check_pgsql`
 
 *How does it work?*
 
+When using `check_pgsql`, you're able to decide whether you're connecting to a local or remote host, the port that you wish to connect on to access that host, the database you're connecting to as well as credentials for authenticating to that database, and options for performance testing and overall timeout for the plugin. The result of this configuration is a command with can automate the process of testing whether your `pgsql` server.
 
 *What does it check?*
 
+`check_pgsql` checks by looking at the parameters you submit for the plugin and then looking at the response from the database. There are some defaults that you can get away with not having to supply parameters for, but it's pretty much required to pass in the correct parameters for your database or you'll receive errors stating the issue that came up (e.g. incorrect database, incorrect user attempting to login to database, etc.) If the parameters supplied work with the database, then you'll receive a response with the plugin that shows *OK - database_name*, and the elapsed time it took reach the database and login. 
+
 
 *Is it compiled code or scripted code?*
+
+The plugin `check_pgsql` is written in *C*, which means that it's compiled code.
 
 
 ### Reflection
