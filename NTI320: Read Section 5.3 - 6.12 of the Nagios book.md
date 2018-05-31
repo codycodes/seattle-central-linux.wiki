@@ -27,7 +27,7 @@ When using `check_pgsql`, you're able to decide whether you're connecting to a l
 
 *What does it check?*
 
-`check_pgsql` checks by looking at the parameters you submit for the plugin and then looking at the response from the database. There are some defaults that you can get away with not having to supply parameters for, but it's pretty much required to pass in the correct parameters for your database or you'll receive errors stating the issue that came up (e.g. incorrect database, incorrect user attempting to login to database, etc.) If the parameters supplied work with the database, then you'll receive a response with the plugin that shows *OK - database_name*, and the elapsed time it took reach the database and login. 
+`check_pgsql` checks by looking at the parameters you submit for the plugin and then looking at the response from the database. There are some defaults that you can get away with not having to supply parameters for, but it's pretty much required to pass in the correct parameters for your database or you'll receive errors stating the issue that came up (e.g. incorrect database, incorrect user attempting to login to database, etc.) If the parameters supplied work with the database, then you'll receive a response with the plugin that shows *OK - database_name*, and the elapsed time it took reach the database and login.
 
 
 *Is it compiled code or scripted code?*
@@ -38,3 +38,5 @@ The plugin `check_pgsql` is written in *C*, which means that it's compiled code.
 ### Reflection
 
 *What have you learned from the study of these monitors that you can use to create your own?*
+
+The study of these monitors taught me that in general, for anything that you want to monitor, there's a basis of plugin code that does that. What I mean is that for instance with the check_ftp command we're able to utilize the codebase of check_tcp with more custom-tailored or fine-tuned options to enable us to get the functionality we want and abstract it to netwok administrators around the world.
