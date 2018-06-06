@@ -25,7 +25,11 @@
       * [Chapters 2 & 3 - Cheat Sheet](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Cheat-Sheet)
     * [Cacti Install Guide](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Cacti-Install)
     * Class Notes
-      * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI:320-04-26-18-Notes)  
+      * [04-26-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-04-26-18-Notes)
+      * [05-03-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-05-03-18-Notes)
+      * [05-24-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-05-24-18-Notes)
+      * [05-31-18](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-05-31-18-Notes)
+
     * Nagios: System and Network Monitoring
       * [Chapters 2 & 3](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-2---3-of-the-Nagios-book)
       * [Chapters 4 & 5](https://github.com/codycodes/Linux_at_SCC_NTI/wiki/NTI320:-Read-Chapters-4---5-of-the-Nagios-book)
